@@ -1,0 +1,4 @@
+AppStoreAssets/**/*.png filter=lfs diff=lfs merge=lfs -text
+AppStoreAssets/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+AppStoreAssets/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+AppStoreAssets/**/*.psd filter=lfs diff=lfs merge=lfs -text

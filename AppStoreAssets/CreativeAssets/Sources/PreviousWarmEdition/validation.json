@@ -1,0 +1,148 @@
+{
+  "verified_on": "2026-10-24",
+  "creative_assets": [
+    {
+      "file": "Header-zh-Hans-3840x1646.png",
+      "placement": "Header",
+      "locale": "zh-Hans",
+      "size": [
+        3840,
+        1646
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1915,
+        821
+      ],
+      "bytes": 6096853,
+      "sha256": "a46329a94b3196a677ecf8a2ab3b36c48f25d5c4747bc3739a1827830cb3da5b",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    },
+    {
+      "file": "Header-ja-3840x1646.png",
+      "placement": "Header",
+      "locale": "ja",
+      "size": [
+        3840,
+        1646
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1915,
+        821
+      ],
+      "bytes": 6073901,
+      "sha256": "c1e14777ce23cd04ea2155a13a646ad4f80d4c28219e3119be7824a754a26c3a",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    },
+    {
+      "file": "Header-en-3840x1646.png",
+      "placement": "Header",
+      "locale": "en",
+      "size": [
+        3840,
+        1646
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1915,
+        821
+      ],
+      "bytes": 6392714,
+      "sha256": "fc2c42cd39dbba7d36e65429c512474df4c36367850b57bab81c787b38dd3928",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    },
+    {
+      "file": "SearchResults-zh-Hans-1920x1280.png",
+      "placement": "SearchResults",
+      "locale": "zh-Hans",
+      "size": [
+        1920,
+        1280
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3398769,
+      "sha256": "c3d4f92081a0f2dffc04ad6777d991d6bf83b032c1e4683faa171944cb1875bf",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    },
+    {
+      "file": "SearchResults-ja-1920x1280.png",
+      "placement": "SearchResults",
+      "locale": "ja",
+      "size": [
+        1920,
+        1280
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3376655,
+      "sha256": "eb61cbe8e28f82598eef389ca3747c56696cef69a0c881e96a12a879b727e82e",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    },
+    {
+      "file": "SearchResults-en-1920x1280.png",
+      "placement": "SearchResults",
+      "locale": "en",
+      "size": [
+        1920,
+        1280
+      ],
+      "mode": "RGB",
+      "alpha": false,
+      "profile": "sRGB",
+      "native_generation_size": [
+        1536,
+        1024
+      ],
+      "bytes": 3634091,
+      "sha256": "1bef8ffc58de3f97a4dd3e633fde168e028b619677ec8102aa13203c1a3175a8",
+      "color_encoding": "sRGB PNG chunk; macOS identifies sRGB IEC61966-2.1"
+    }
+  ],
+  "subscription_logos_original_sha256": {
+    "scphub-pro-weekly.png": "e39624738c210d4ef73967329597af6754b75167a4d474e28d31256789d4a25c",
+    "scphub-pro-monthly.png": "cc42d7515f8da04c583f08c0edf20107bfde03fce82dc50df9713c5dde2db3ef",
+    "scphub-pro-yearly.png": "78baa1b593a4729c9dd3b6733eecee9c6384b6c1dcc76f3a39b8535a148660eb"
+  },
+  "subscription_logos_move_integrity": "3 of 3 byte-identical",
+  "safe_rectangles_from_official_templates": {
+    "Header_3840x1646": [
+      1097,
+      493,
+      2743,
+      1154
+    ],
+    "SearchResults_3840x2560": [
+      836,
+      765,
+      3004,
+      1795
+    ],
+    "SearchResults_1920x1280": [
+      418,
+      382.5,
+      1502,
+      897.5
+    ]
+  },
+  "app_store_connect_preview": "not uploaded; device preview pending in App Store Connect",
+  "central_text_safe_area_check": "15 of 15 recognized lines inside official safe areas",
+  "manual_visual_review": "All six exported assets inspected in official safe area overview; localized wording confirmed."
+}

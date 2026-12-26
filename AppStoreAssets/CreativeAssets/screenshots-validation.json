@@ -1,0 +1,640 @@
+{
+  "verified_on": "2026-10-26",
+  "screenshot_count": 36,
+  "rich_reading_count": 9,
+  "locales": [
+    "zh-Hans",
+    "ja",
+    "en"
+  ],
+  "scenes": [
+    "browse",
+    "search",
+    "read",
+    "comments"
+  ],
+  "screenshots": [
+    {
+      "file": "Screenshots/iPhone/zh-Hans/01-browse-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "zh-Hans",
+      "scene": "browse",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1418023,
+      "sha256": "fb05d017b56241d5a31dcf36a097bce41baf72b421335a7ca5d6fee3bc73766b"
+    },
+    {
+      "file": "Screenshots/iPhone/zh-Hans/02-search-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "zh-Hans",
+      "scene": "search",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 569854,
+      "sha256": "706148be25e94d5e13c02aed6be90459e909e6a27917ab7c9cf50d3e54e9b5e0"
+    },
+    {
+      "file": "Screenshots/iPhone/zh-Hans/03-read-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "zh-Hans",
+      "scene": "read",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 859989,
+      "sha256": "9407a52a9a848082194eaa80451df0fbd176271a428bb414ba4f88c510254a7a"
+    },
+    {
+      "file": "Screenshots/iPhone/zh-Hans/04-comments-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "zh-Hans",
+      "scene": "comments",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 352993,
+      "sha256": "59467b9ade04542fa87da6e7559cf8d5af009272571cea0a9f1f931ac1fefdbe"
+    },
+    {
+      "file": "Screenshots/iPhone/ja/01-browse-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "ja",
+      "scene": "browse",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1309622,
+      "sha256": "46d16bf9732d4553745cc93cac7024a2aabcb762ea63f12d4541f6f2b8541731"
+    },
+    {
+      "file": "Screenshots/iPhone/ja/02-search-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "ja",
+      "scene": "search",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 519621,
+      "sha256": "6cf7bade9a84ec0721ce7940c54a8120c92dbfdfcffc40effb57397cd3e39c3e"
+    },
+    {
+      "file": "Screenshots/iPhone/ja/03-read-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "ja",
+      "scene": "read",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 758148,
+      "sha256": "3b331743fc825623d67e604b791b86dcf0d7e3ca1d4651756615ad2d63b94a93"
+    },
+    {
+      "file": "Screenshots/iPhone/ja/04-comments-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "ja",
+      "scene": "comments",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 409706,
+      "sha256": "38eb145a6dd00ce99e152320b2d2356ef1351dc1b8332ab6301fa69171fd1401"
+    },
+    {
+      "file": "Screenshots/iPhone/en/01-browse-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "en",
+      "scene": "browse",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1421298,
+      "sha256": "e449cc1ab2c2ae44988be061e3e00479ec60f86c76dd050cecea0cb988ba3f16"
+    },
+    {
+      "file": "Screenshots/iPhone/en/02-search-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "en",
+      "scene": "search",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 488607,
+      "sha256": "6f2a29626aa87d62eb2fdb11bc7f1b39197831373ebfc9dd0f073b2356d8d7d2"
+    },
+    {
+      "file": "Screenshots/iPhone/en/03-read-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "en",
+      "scene": "read",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 836593,
+      "sha256": "7b443df45926a047dd516aadc2a390b74ac07fd6e55bdf6a00727beacf86d196"
+    },
+    {
+      "file": "Screenshots/iPhone/en/04-comments-1206x2622.png",
+      "platform": "iPhone",
+      "locale": "en",
+      "scene": "comments",
+      "size": [
+        1206,
+        2622
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 406829,
+      "sha256": "94df7a28b938f2ffded9924e1ea8b29a3e0285800e186c602013945a743cb989"
+    },
+    {
+      "file": "Screenshots/iPad/zh-Hans/01-browse-2752x2064.png",
+      "platform": "iPad",
+      "locale": "zh-Hans",
+      "scene": "browse",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 2308867,
+      "sha256": "ba33dfa618a4dade4911f191a3777e356434edc0b20806ad402df838d79f4966"
+    },
+    {
+      "file": "Screenshots/iPad/zh-Hans/02-search-2752x2064.png",
+      "platform": "iPad",
+      "locale": "zh-Hans",
+      "scene": "search",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 626648,
+      "sha256": "e1a19fcae5ee24f8a81b3137cfe2736edf2ac351dc26d2cc230cf104c232f08e"
+    },
+    {
+      "file": "Screenshots/iPad/zh-Hans/03-read-2752x2064.png",
+      "platform": "iPad",
+      "locale": "zh-Hans",
+      "scene": "read",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1592692,
+      "sha256": "3188ac9797d2f589bebcc00db86bbcbf58259628096266f4c147433d16cea00a"
+    },
+    {
+      "file": "Screenshots/iPad/zh-Hans/04-comments-2752x2064.png",
+      "platform": "iPad",
+      "locale": "zh-Hans",
+      "scene": "comments",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1016835,
+      "sha256": "e2e0d0de8fc848a1a9f9b99ea33822b25ca910d9223a852aaf583bc606c0e7df"
+    },
+    {
+      "file": "Screenshots/iPad/ja/01-browse-2752x2064.png",
+      "platform": "iPad",
+      "locale": "ja",
+      "scene": "browse",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 2368396,
+      "sha256": "83dd36f125c9df3c5688df12311ff0cf328c7c0c0916561627c0b60c381c4fb6"
+    },
+    {
+      "file": "Screenshots/iPad/ja/02-search-2752x2064.png",
+      "platform": "iPad",
+      "locale": "ja",
+      "scene": "search",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 627755,
+      "sha256": "13f669b655a48b0db60e846c1cf8d3059e8e180578397268827140d24cf7e236"
+    },
+    {
+      "file": "Screenshots/iPad/ja/03-read-2752x2064.png",
+      "platform": "iPad",
+      "locale": "ja",
+      "scene": "read",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1201534,
+      "sha256": "07c8e7567e5d51e16af1ae72e8603238bf33c58acfd38ccfec1b8f1330ef4f87"
+    },
+    {
+      "file": "Screenshots/iPad/ja/04-comments-2752x2064.png",
+      "platform": "iPad",
+      "locale": "ja",
+      "scene": "comments",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1121446,
+      "sha256": "b49c1e67b882b3f09f55b94ee783dcf4507b749eebc3aa1709b1023e886915af"
+    },
+    {
+      "file": "Screenshots/iPad/en/01-browse-2752x2064.png",
+      "platform": "iPad",
+      "locale": "en",
+      "scene": "browse",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 2079935,
+      "sha256": "9b662d19725b4d2285a5de5719739741549460edbc96ef51516fe57d34465a1f"
+    },
+    {
+      "file": "Screenshots/iPad/en/02-search-2752x2064.png",
+      "platform": "iPad",
+      "locale": "en",
+      "scene": "search",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 712862,
+      "sha256": "33ecdee867c628a70d57e4254fc33f7b3cd192b70382778bbbf38469368c5691"
+    },
+    {
+      "file": "Screenshots/iPad/en/03-read-2752x2064.png",
+      "platform": "iPad",
+      "locale": "en",
+      "scene": "read",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1562646,
+      "sha256": "17028a784eb50247a4ae69f50c639801241bca68870169d486ba6c52c01ce09f"
+    },
+    {
+      "file": "Screenshots/iPad/en/04-comments-2752x2064.png",
+      "platform": "iPad",
+      "locale": "en",
+      "scene": "comments",
+      "size": [
+        2752,
+        2064
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1047935,
+      "sha256": "ebe70ca68cd4c45e196f87f22d5febc7c55428d2123d8cf4f9a3500af3e61f35"
+    },
+    {
+      "file": "Screenshots/Mac/zh-Hans/01-browse-2880x1800.png",
+      "platform": "Mac",
+      "locale": "zh-Hans",
+      "scene": "browse",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1600654,
+      "sha256": "4cc6febbdaea89eac5340a1abc11957074f409b2a78f186a05db4259718405d3"
+    },
+    {
+      "file": "Screenshots/Mac/zh-Hans/02-search-2880x1800.png",
+      "platform": "Mac",
+      "locale": "zh-Hans",
+      "scene": "search",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 940722,
+      "sha256": "f82acce825e382e279319ca2d83ef218119701c4eeafd5c699b5d2c9ff146883"
+    },
+    {
+      "file": "Screenshots/Mac/zh-Hans/03-read-2880x1800.png",
+      "platform": "Mac",
+      "locale": "zh-Hans",
+      "scene": "read",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1373294,
+      "sha256": "a90ace15fd48217416be567a28012d9772933d9312a245319a2217b8b8b1fc77"
+    },
+    {
+      "file": "Screenshots/Mac/zh-Hans/04-comments-2880x1800.png",
+      "platform": "Mac",
+      "locale": "zh-Hans",
+      "scene": "comments",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 558549,
+      "sha256": "6d7277dd1ad8fcb5d9c7827ea49eb16052b7c285951aea06aed69b290113320d"
+    },
+    {
+      "file": "Screenshots/Mac/ja/01-browse-2880x1800.png",
+      "platform": "Mac",
+      "locale": "ja",
+      "scene": "browse",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1603029,
+      "sha256": "0cc50c03525aedd67fcf431d31daafb7e34e8b2418f95cd980a14936c37dc006"
+    },
+    {
+      "file": "Screenshots/Mac/ja/02-search-2880x1800.png",
+      "platform": "Mac",
+      "locale": "ja",
+      "scene": "search",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 968206,
+      "sha256": "e546ccc505f3706823c678c99b432f1d9cc317c8e8d38cd135dd8f21248431b4"
+    },
+    {
+      "file": "Screenshots/Mac/ja/03-read-2880x1800.png",
+      "platform": "Mac",
+      "locale": "ja",
+      "scene": "read",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1363959,
+      "sha256": "6bc26d0c0c601ab442e9859843a922c87b6ba885cc3074e00a73f17bd041a125"
+    },
+    {
+      "file": "Screenshots/Mac/ja/04-comments-2880x1800.png",
+      "platform": "Mac",
+      "locale": "ja",
+      "scene": "comments",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 668985,
+      "sha256": "d5e460bb4eb9d50ccccaa12e23fd730bfeffab4e72f93c79ac755322ffdfe507"
+    },
+    {
+      "file": "Screenshots/Mac/en/01-browse-2880x1800.png",
+      "platform": "Mac",
+      "locale": "en",
+      "scene": "browse",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1376519,
+      "sha256": "73cf37248a26f3fa0ce4851e94a3bb86e557da93be576fbc882a4d83bf281b03"
+    },
+    {
+      "file": "Screenshots/Mac/en/02-search-2880x1800.png",
+      "platform": "Mac",
+      "locale": "en",
+      "scene": "search",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1175980,
+      "sha256": "dc587fc899590763e07dbf76e6386f64b4266b34dbf49e1052080afa662b6bf9"
+    },
+    {
+      "file": "Screenshots/Mac/en/03-read-2880x1800.png",
+      "platform": "Mac",
+      "locale": "en",
+      "scene": "read",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 1403632,
+      "sha256": "85f3de7637fff6c2a38437177067d44e263d985e0b6cd610af47517e803c1bdf"
+    },
+    {
+      "file": "Screenshots/Mac/en/04-comments-2880x1800.png",
+      "platform": "Mac",
+      "locale": "en",
+      "scene": "comments",
+      "size": [
+        2880,
+        1800
+      ],
+      "mode": "RGB",
+      "bits_per_channel": 8,
+      "alpha": false,
+      "profile": "sRGB (PNG sRGB chunk)",
+      "bytes": 575476,
+      "sha256": "13e36a923307f464e51331e2ac03896d55882cb5ecfe5310cf8ab912562428f4"
+    }
+  ],
+  "native_capture_provenance": "Sources/Captures/capture-framing.json",
+  "ocr_review": "Review/screenshots-ocr-check.json",
+  "rich_reader": {
+    "article": "SCP-131",
+    "visible_elements": [
+      "original illustration",
+      "image caption",
+      "bold metadata fields",
+      "body paragraphs"
+    ],
+    "capture_layout": {
+      "iPhone": "portrait",
+      "iPad": "portrait native reading detail inside landscape export",
+      "Mac": "narrow native window, document detail framing"
+    },
+    "illustration_author": "VolgunStrife",
+    "license": "CC BY-SA 3.0",
+    "sources": [
+      "https://scp-wiki.wikidot.com/scp-131",
+      "https://scp-wiki-cn.wikidot.com/scp-131",
+      "https://scp-jp.wikidot.com/scp-131"
+    ]
+  },
+  "validation": {
+    "dimensions_rgb_8bit_no_alpha_srgb": "36 of 36 passed",
+    "forbidden_text_ocr": "0 of 36 have test ads, capture account or specified profanity",
+    "article_number_ocr": "9 of 9 rich reading screenshots",
+    "subscription_logos": "3 of 3 byte-identical",
+    "hero_integrity": "6 of 6 match existing validation hashes",
+    "app_store_connect": "Not uploaded"
+  },
+  "app_fix": {
+    "file": "scphub/scphub/src/Views/File/FileDiscussion.swift",
+    "change": "NavigationView to NavigationStack in FileDiscussionSheet",
+    "status": "Uncommitted workspace change",
+    "builds": {
+      "iOS": "BUILD SUCCEEDED",
+      "macOS": "BUILD SUCCEEDED"
+    },
+    "runtime": {
+      "iPad_full_feature_capture": "3 tests, 0 failures",
+      "iPhone_rich_reading": "3 tests, 0 failures",
+      "iPad_portrait_rich_reading": "3 tests, 0 failures",
+      "Mac_comments": "English, Chinese and Japanese opened, loaded real comments, and closed without crashing"
+    }
+  }
+}

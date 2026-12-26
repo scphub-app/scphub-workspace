@@ -1,0 +1,197 @@
+[
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          1667.9039912853359,
+          631.5224691365737,
+          2412.0960078868984,
+          796.87075099692515
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          1395.3488254395484,
+          848.00000182977419,
+          2466.9767551270484,
+          993.17965881219607
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "翻开档案，读见未知。"
+      }
+    ],
+    "file" : "Header-zh-Hans-3840x1646.png"
+  },
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          841.96738473186065,
+          459.29350757402005,
+          1234.3116840482669,
+          558.57141589921525
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          527.44185116103586,
+          588.00000070434749,
+          1398.1395440321296,
+          717.00000070434749
+        ],
+        "confidence" : 0.5,
+        "inside_official_safe_area" : true,
+        "text" : "SCP档案阅读器"
+      },
+      {
+        "box_top_left_pixels" : [
+          613.95349103633237,
+          727.84313804241719,
+          1306.0465086144573,
+          797.99999839397969
+        ],
+        "confidence" : 0.30000001192092896,
+        "inside_official_safe_area" : true,
+        "text" : "浏览•搜索•离线阅读"
+      }
+    ],
+    "file" : "SearchResults-zh-Hans-1920x1280.png"
+  },
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          1667.9887996330481,
+          631.94774684819583,
+          2412.0111995353918,
+          796.44547328862552
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          1428.8372389861615,
+          848.00000358037789,
+          2455.813923556474,
+          1004.3389775794012
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "未知を、読み解く。"
+      }
+    ],
+    "file" : "Header-ja-3840x1646.png"
+  },
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          842.02211197342695,
+          462.30714283873351,
+          1237.0476551863176,
+          561.13512288023742
+        ],
+        "confidence" : 0.5,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          546.12488539293872,
+          587.23856870843576,
+          1371.21405775622,
+          720.56873838617003
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPを読むアプリ"
+      },
+      {
+        "box_top_left_pixels" : [
+          591.62789697224741,
+          732.99999944953265,
+          1328.3720986324038,
+          797.99999944953265
+        ],
+        "confidence" : 0.5,
+        "inside_official_safe_area" : true,
+        "text" : "閲覧・検索・オフライン読書"
+      }
+    ],
+    "file" : "SearchResults-ja-1920x1280.png"
+  },
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          1667.9263301507119,
+          631.63478145477802,
+          2412.0736690178992,
+          796.75843868134052
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          1304.3661227408754,
+          842.03026364131847,
+          2558.5191989127507,
+          994.43753598018554
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "Read the unknown."
+      }
+    ],
+    "file" : "Header-en-3840x1646.png"
+  },
+  {
+    "central_text" : [
+      {
+        "box_top_left_pixels" : [
+          841.65467174658306,
+          459.90637341639558,
+          1234.6253443540049,
+          560.65822735926668
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "SCPHub"
+      },
+      {
+        "box_top_left_pixels" : [
+          520.91819347740102,
+          591.27017441387534,
+          1430.6837574422448,
+          720.4470695554769
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "Your SCP reader."
+      },
+      {
+        "box_top_left_pixels" : [
+          532.78224839451195,
+          733.80363725576422,
+          1387.167990582012,
+          794.05372499380121
+        ],
+        "confidence" : 1,
+        "inside_official_safe_area" : true,
+        "text" : "Browse • Search • Read offline"
+      }
+    ],
+    "file" : "SearchResults-en-1920x1280.png"
+  }
+]
