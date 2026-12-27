@@ -94,3 +94,7 @@ release-state.json
 *.temp
 *.bak
 *.backup
+
+# Local workspace tooling (machine specific)
+/.local/
+/dev

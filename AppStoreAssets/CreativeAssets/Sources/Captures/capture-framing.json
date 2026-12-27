@@ -1,0 +1,614 @@
+[
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1898
+    ],
+    "file": "Mac-en-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-en-01-browse.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "d919aa2becc015d01198455ee64a247c8ea56a8e0221b82486e54c4dbc51abfb",
+    "exported_sha256": "30784d983de4177df78ef24f4565ff5404edadc464c603af52af3574935d7ac3"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1499
+    ],
+    "file": "Mac-en-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-en-02-search.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "31bba239bc6d13c28a6dd152829ee5ff96ec4cf414c55b2c2703cda5cf4b073b",
+    "exported_sha256": "adae0dac768122cb9162b226f18723bd21ca5da2f0b86f806c58362c084bf45c"
+  },
+  {
+    "crop_top_left_pixels": [
+      40,
+      104,
+      1302,
+      1295
+    ],
+    "file": "Mac-en-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-en-03-read.jpg",
+    "native_size": [
+      1382,
+      1772
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "223b5a8003175625924b8cb49ecbfd1fac252cc98e31debcf319317a7b4d4cc5",
+    "exported_sha256": "424c66fa25543b050f47791fc22103b3cff72bb20af9ab0ed1b462d1d7e44ba6"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1440,
+      1330
+    ],
+    "file": "Mac-en-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-en-04-comments.jpg",
+    "native_size": [
+      1440,
+      1330
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "3eed644de729bb7b5379f7e71048c02fbd351b789bb51044d38894382b452ff3",
+    "exported_sha256": "2cd3a14c53429e1af7331df1f9b8d7aced4322e6242acdea4c4dec56c01661eb"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1898
+    ],
+    "file": "Mac-ja-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-ja-01-browse.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "633a9a38e107d1f92a12a2bac5aa3ad740d917308ffff6fb43ce973c07bad61b",
+    "exported_sha256": "2a3530c585b424ed5f974f82ae959a379f390d0d13506b02c432d6763ac922ea"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1499
+    ],
+    "file": "Mac-ja-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-ja-02-search.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "6787432381ea0bffb7124621bf185bd1ec34ba4ef97118b5d65a3163272d917d",
+    "exported_sha256": "be2ea879619e9f1a62de45c3e10d38e57d0bd58b770d4b2dbeb8658b0cedb6bf"
+  },
+  {
+    "crop_top_left_pixels": [
+      40,
+      104,
+      1302,
+      1295
+    ],
+    "file": "Mac-ja-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-ja-03-read.jpg",
+    "native_size": [
+      1382,
+      1772
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "5c00422a0310fbc24d05bad1e61f3531e3210837c5edb0392b25124b5ca2b1ce",
+    "exported_sha256": "f3be62bc3c8f48f94bcdf834b372e27bd41f8be9e6235d78ec1245eab940574d"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1440,
+      1330
+    ],
+    "file": "Mac-ja-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-ja-04-comments.jpg",
+    "native_size": [
+      1440,
+      1330
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "06078ecdc8c332f75b326dffdfa57214f340acaa43f887e70e5ef894be9f7ffe",
+    "exported_sha256": "213a5722c5e82805dce34a3bb7539c721c52feaaec3a81f123a8f82f58348e00"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1898
+    ],
+    "file": "Mac-zh-Hans-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-zh-Hans-01-browse.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "1084715a9028a2a97d9c0d47240a96967f584c351873054f19fc5135bc6f260b",
+    "exported_sha256": "d25c6165a32ec9faaed51805c8312fbf5f2778c55259fb660c88620339014471"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      3024,
+      1499
+    ],
+    "file": "Mac-zh-Hans-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-zh-Hans-02-search.jpg",
+    "native_size": [
+      3024,
+      1898
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "2d82e25e28895d8b924c827c1abe0e80aa228708dff692d35cab7d7c08675ef8",
+    "exported_sha256": "05853b03bb861337b8e069aebcd16f0b7226d35cafe564f5a8aebe3927c4e264"
+  },
+  {
+    "crop_top_left_pixels": [
+      40,
+      104,
+      1302,
+      1295
+    ],
+    "file": "Mac-zh-Hans-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-zh-Hans-03-read.jpg",
+    "native_size": [
+      1382,
+      1772
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "d4a1fc29cb280585fedd1acbbd07467ef04f6f6cfac844e0774b49dff74d8ead",
+    "exported_sha256": "5bf41e1f4bd17073311992d89817f6344c713e700b1b81bcfac766779363414e"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1440,
+      1330
+    ],
+    "file": "Mac-zh-Hans-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/Mac-zh-Hans-04-comments.jpg",
+    "native_size": [
+      1440,
+      1330
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "816a27a874e1bae9913425d3c9c48194f7d71ecc070843af3a2f4c4d110be3a6",
+    "exported_sha256": "e3472f8479cd4573fba4e8c050a8e2643f640f5e11c6f6de0c24302b6f194769"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      2064
+    ],
+    "file": "iPad-en-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-en-01-browse.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "904913075b9fab373f1bb1851375185a67dc1644ee086211b85fd4e1a5ef0670",
+    "exported_sha256": "176e50c3f117516840eab16a6f84b25993b03d2240c2018dfea6398e30825034"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-en-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-en-02-search.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "476402be88752ce23f76619484f7510f1b026cb474bcd22eb3e0846111d219ea",
+    "exported_sha256": "14eff55b577b087205290bfb823f64a47ea66726a6f24638f83f5202ca47ee83"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2064,
+      2174
+    ],
+    "file": "iPad-en-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-en-03-read.png",
+    "native_size": [
+      2064,
+      2752
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "2f65a9dc01b077f3986c6917af8692226b31ae89bde8a88fbff7e7f4ee1b76ac",
+    "exported_sha256": "b4a3a0787ea6967a9e4d663e921db32b6556814b465fc8d8a26996f76d2501ad"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-en-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-en-04-comments.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "c4ff7e5b1063a0a415cfcb34b443a7f77d8cbeb59df2c45650bb6dd7953f2be7",
+    "exported_sha256": "d044e34604e7e6d095e049b1ba65007aecb238e3b484de1412daf3baa4f8208d"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      2064
+    ],
+    "file": "iPad-ja-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-ja-01-browse.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "fbe721b3bc171ebca6935567bd05f6a6d915912fb5a6369b5653226b5579c7d5",
+    "exported_sha256": "4964cbfa7c91cc8b3b0a3c636bc84e998b08050c9d06e11705f76241c70061b0"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-ja-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-ja-02-search.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "6f813df53004dff96a0633b48ab9d2c1e2b5f7c4dc7817448c162d932c5648d7",
+    "exported_sha256": "9094144d70cab7d259411e03ef3658cfed669660304de900aedf1398284cf679"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2064,
+      2174
+    ],
+    "file": "iPad-ja-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-ja-03-read.png",
+    "native_size": [
+      2064,
+      2752
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "2981bbae11b1ae3ad041a0848ca6f505adc7ed32bd46a1f8fc0e037b87eff61d",
+    "exported_sha256": "870a7b4220d85315fadc55cbe69d9a814f6079e9b913ff96dfcf779072ce0dfc"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-ja-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-ja-04-comments.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "238ba197c2326840d3d4f49437035cbf417a4b69a637736bc6c48e179f5a1b16",
+    "exported_sha256": "417a51963b1cea07c0ae3dbbeb84579ee919aa58b92e0887883ce3751aef6e79"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      2064
+    ],
+    "file": "iPad-zh-Hans-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-zh-Hans-01-browse.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "57c64f4448af5763613477ed70b5df420336038f4375ba184af4ee9911f9d21d",
+    "exported_sha256": "4b6ac5f04fa3745bb75caa9bb374e201c93166f655198188a5190f3429172768"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-zh-Hans-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-zh-Hans-02-search.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "edd64e52089dd88650ef104c10e962f72792338da622d2118449f3ca2654294d",
+    "exported_sha256": "00fcf2f06b1818ee0703a6add874d8a08df8d5896b5a5ba4b65a629ec30ed573"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2064,
+      2174
+    ],
+    "file": "iPad-zh-Hans-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-zh-Hans-03-read.png",
+    "native_size": [
+      2064,
+      2752
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "a1b491ae930945c81476136c5c7deaa729c0a6e541b4f7ece0d61b91539adf9e",
+    "exported_sha256": "ba4a46f9ac7b10d5198becf97d7a9f8162bb72197c743a531b982cd5cc4bfd83"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      2752,
+      1630
+    ],
+    "file": "iPad-zh-Hans-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPad-zh-Hans-04-comments.png",
+    "native_size": [
+      2752,
+      2064
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "fde605e4c9893f02f295ad0ab1bf5c24b5226b183c1b0df54e70bd32d9c97127",
+    "exported_sha256": "06b6e735cd42027c0e800ffe80bcab2c3a8ebf0d3b74ef423d465a88d2061b73"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-en-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-en-01-browse.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "edf7daba8b517bfcefdd125ba4f0f2c2feb20c01897706d8e011973b358c549a",
+    "exported_sha256": "be61b1ffda528119dc52af6aeda8aef595748dc5b0c65e2ee700ec6a26a47254"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-en-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-en-02-search.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "d330862252a2d1717476641ee621138139aa2d9db8b73224cd95ceaff8dd88e4",
+    "exported_sha256": "dfd817a9770860b628a024bdc516f303d3efd2235ce700329b7eee5acea1cdad"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-en-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-en-03-read.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "b3889aa0ce5ad6c4dca4320325faae65c9a68c2d34a46d974acabc777f315d9b",
+    "exported_sha256": "d234c34987da8b6b06b2baa62f6236bf03387f9bc3b4447a18931c6b707486e7"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-en-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-en-04-comments.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "cb66cd2eebae66903d52bb70e8a67b4111bc37e4636fd35f2fba450dd5f7a592",
+    "exported_sha256": "c401d31d5e5e3cd356e7ad44f85882b00183767536e59f3eff93326817c18e81"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-ja-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-ja-01-browse.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "4eeb837015d5493a5d0520d96c6104d61e98f77fbd936552a56c78967167d8c4",
+    "exported_sha256": "b05a72c3e8cadca4d6836874653a3fb5dfd437c7d6699024654e1c7e86756474"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-ja-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-ja-02-search.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "10553bf8cb66d14717eb5867099afc93694274173630548c13ce5626ff844f36",
+    "exported_sha256": "9dfefc77b1f5a6bd6f1e074fb18b495c8a429996229fc18caf809e9d02ba99ed"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-ja-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-ja-03-read.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "a3f1598c8c2eedeb734256f5269a2c6edc1d30eb3dee599428dd91586d2daefa",
+    "exported_sha256": "73864a1319a7b99a1b3399627b8234d53c03d4e28063a98e03c8b9f3e5bbcae9"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-ja-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-ja-04-comments.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "e16c94bb6e27ee9ebb9dbb06c7b3bfd5ecac98917d8d3c621bb3fe92dcd25271",
+    "exported_sha256": "1114a0ee4891bd60e9400a8d7747e733e217b0abf53f2d25c4bc90155f3b9381"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-zh-Hans-01-browse.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-zh-Hans-01-browse.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "7bea436166ac95cbceeb54ae2ef5fba407777d66607a230ef7aa6c997466214f",
+    "exported_sha256": "f79501f750f4ce61a781eff7c744add6054401026887641f57bf17a4a5e25b1b"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2622
+    ],
+    "file": "iPhone-zh-Hans-02-search.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-zh-Hans-02-search.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Complete native UI capture",
+    "native_sha256": "0599bd67f21f918a6d190a9e8eaa423a00929a27a62d76f79df68983b9b141cd",
+    "exported_sha256": "2811637282dceff81b91440ddb7f71b99b5465e4187bba07cd4248411cf6484b"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-zh-Hans-03-read.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-zh-Hans-03-read.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "c287500ee35c6cc71f051eccbda8c34e747a4eec4daf41729181f5a5aa8d7c79",
+    "exported_sha256": "253c115c492cbea8c8ccffe605cf2340af71aded3eb7a9e5a3a8e5b37e0d02c7"
+  },
+  {
+    "crop_top_left_pixels": [
+      0,
+      0,
+      1206,
+      2071
+    ],
+    "file": "iPhone-zh-Hans-04-comments.png",
+    "native_file": "/private/tmp/scphub-selected-native/iPhone-zh-Hans-04-comments.png",
+    "native_size": [
+      1206,
+      2622
+    ],
+    "purpose": "Native UI detail framing",
+    "native_sha256": "5cfad8e33624a478138ec57330880d7011954c19dc050df64e61eef9a8c32190",
+    "exported_sha256": "614c2790068a5bed4465fc1d5c68b0b2998ef10cba79762feb891d2abc4729b2"
+  }
+]

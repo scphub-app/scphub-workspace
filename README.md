@@ -14,7 +14,7 @@ git submodule update --init --recursive
 ```
 
 未获私有仓库授权的访客仍可查看根仓库资料，但无法初始化 submodule。根仓库暂不授予统一
-开源许可证；子仓库继续适用各自许可证，`SubscriptionProductLogos/` 中的产品标识也不因此
+开源许可证；子仓库继续适用各自许可证，`AppStoreAssets/SubscriptionProductLogos/` 中的产品标识也不因此
 获得额外授权。
 
 ## 目录与职责
@@ -23,7 +23,9 @@ git submodule update --init --recursive
 scphub-workspace/
 ├── .github/                  # Dependabot、集成 CI 与安全自动合并
 ├── document-packs/           # 只公开生成说明和脚本，不公开生成内容
-├── SubscriptionProductLogos/ # 产品素材（不额外授予许可）
+├── AppStoreAssets/           # 商店创意素材及订阅产品标识
+│   ├── CreativeAssets/       # Header / Search Results / Screenshots（中、日、英）
+│   └── SubscriptionProductLogos/ # 订阅产品素材（不额外授予许可）
 ├── skills/                   # 工作区辅助技能
 ├── tools/                    # 私有 submodule：数据与发布工具
 ├── scphub/                   # 私有 submodule：iOS/macOS App
@@ -46,7 +48,7 @@ scphub-workspace/
 首次使用：
 
 ```bash
-cd /Users/swift/Desktop/scphub.nosync/tools
+cd /Users/swift/Desktop/scphub-workspace.nosync/tools
 npm ci
 npm run release -- status
 ```
@@ -157,7 +159,7 @@ site-packs/history/{timestamp}.index.json
 后端常用命令：
 
 ```bash
-cd /Users/swift/Desktop/scphub.nosync/scphub-backend
+cd /Users/swift/Desktop/scphub-workspace.nosync/scphub-backend
 npm ci
 npm test
 npm install --global wrangler@4.85.0
@@ -191,7 +193,7 @@ App 读取 `main_config` 整个 JSON，而不是单独的 Remote Config 字段�
 ## 手动测试
 
 ```bash
-cd /Users/swift/Desktop/scphub.nosync/tools
+cd /Users/swift/Desktop/scphub-workspace.nosync/tools
 npm test
 swift test --disable-sandbox --package-path site-pack-builder
 ```
@@ -200,7 +202,7 @@ App 内容包集成测试：
 
 ```bash
 xcodebuild test \
-  -project /Users/swift/Desktop/scphub.nosync/scphub/scphub.xcodeproj \
+  -project /Users/swift/Desktop/scphub-workspace.nosync/scphub/scphub.xcodeproj \
   -scheme scphub \
   -destination 'platform=iOS Simulator,name=iPhone 16 Pro,OS=18.6' \
   -only-testing:scphubTests/ContentPackIntegrationTests
