@@ -2,7 +2,7 @@ import AppKit
 import Foundation
 
 let args=CommandLine.arguments
-let root=URL(fileURLWithPath:args.count>1 ? args[1] : "/Users/swift/Desktop/scphub-workspace/AppStoreAssets/CreativeAssets")
+let root=URL(fileURLWithPath:args.count>1 ? args[1] : "/Users/swift/Desktop/scphub-workspace.nosync/AppStoreAssets/CreativeAssets")
 let raw=root.appendingPathComponent("Sources/Captures")
 let out=root.appendingPathComponent("Screenshots")
 let cyan=NSColor(srgbRed:0.04,green:0.72,blue:0.86,alpha:1)

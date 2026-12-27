@@ -1,6 +1,6 @@
 import Foundation
 import Vision
-let root=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace/AppStoreAssets/CreativeAssets")
+let root=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace.nosync/AppStoreAssets/CreativeAssets")
 let manager=FileManager.default
 var records:[[String:Any]]=[]
 let files=(manager.enumerator(at:root.appendingPathComponent("Screenshots"),includingPropertiesForKeys:nil)!.allObjects as! [URL]).filter{$0.pathExtension=="png"}.sorted{$0.path<$1.path}

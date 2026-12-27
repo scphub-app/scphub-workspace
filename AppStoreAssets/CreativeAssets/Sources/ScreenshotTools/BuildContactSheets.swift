@@ -1,6 +1,6 @@
 import AppKit
 import Foundation
-let root=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace/AppStoreAssets/CreativeAssets")
+let root=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace.nosync/AppStoreAssets/CreativeAssets")
 let languages=[("zh-Hans","简体中文"),("ja","日本語"),("en","English")]
 for (lang,label) in languages {
  let W:CGFloat=2080,H:CGFloat=2250

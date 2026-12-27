@@ -1,7 +1,7 @@
 from pathlib import Path
 import hashlib, json, struct
 from PIL import Image, ImageCms
-root=Path('/Users/swift/Desktop/scphub-workspace/AppStoreAssets/CreativeAssets')
+root=Path('/Users/swift/Desktop/scphub-workspace.nosync/AppStoreAssets/CreativeAssets')
 specs={'iPhone':(1206,2622),'iPad':(2752,2064),'Mac':(2880,1800)}
 scenes=['browse','search','read','comments']
 records=[]

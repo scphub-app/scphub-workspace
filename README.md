@@ -48,7 +48,7 @@ scphub-workspace/
 首次使用：
 
 ```bash
-cd /Users/swift/Desktop/scphub-workspace/tools
+cd /Users/swift/Desktop/scphub-workspace.nosync/tools
 npm ci
 npm run release -- status
 ```
@@ -159,7 +159,7 @@ site-packs/history/{timestamp}.index.json
 后端常用命令：
 
 ```bash
-cd /Users/swift/Desktop/scphub-workspace/scphub-backend
+cd /Users/swift/Desktop/scphub-workspace.nosync/scphub-backend
 npm ci
 npm test
 npm install --global wrangler@4.85.0
@@ -193,7 +193,7 @@ App 读取 `main_config` 整个 JSON，而不是单独的 Remote Config 字段�
 ## 手动测试
 
 ```bash
-cd /Users/swift/Desktop/scphub-workspace/tools
+cd /Users/swift/Desktop/scphub-workspace.nosync/tools
 npm test
 swift test --disable-sandbox --package-path site-pack-builder
 ```
@@ -202,7 +202,7 @@ App 内容包集成测试：
 
 ```bash
 xcodebuild test \
-  -project /Users/swift/Desktop/scphub-workspace/scphub/scphub.xcodeproj \
+  -project /Users/swift/Desktop/scphub-workspace.nosync/scphub/scphub.xcodeproj \
   -scheme scphub \
   -destination 'platform=iOS Simulator,name=iPhone 16 Pro,OS=18.6' \
   -only-testing:scphubTests/ContentPackIntegrationTests

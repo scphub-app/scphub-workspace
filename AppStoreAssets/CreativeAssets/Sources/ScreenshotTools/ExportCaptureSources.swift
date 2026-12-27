@@ -3,7 +3,7 @@ import CoreGraphics
 import ImageIO
 import CryptoKit
 let from=URL(fileURLWithPath:"/tmp/scphub-selected-native")
-let to=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace/AppStoreAssets/CreativeAssets/Sources/Captures")
+let to=URL(fileURLWithPath:"/Users/swift/Desktop/scphub-workspace.nosync/AppStoreAssets/CreativeAssets/Sources/Captures")
 try FileManager.default.createDirectory(at:to,withIntermediateDirectories:true)
 var report:[[String:Any]]=[]
 for file in try FileManager.default.contentsOfDirectory(at:from,includingPropertiesForKeys:nil).sorted(by:{$0.lastPathComponent<$1.lastPathComponent}) {
