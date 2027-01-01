@@ -28,7 +28,7 @@ For each modified submodule (`scphub`, `scphub-backend`, `tools`):
    git -C scphub lfs fsck
    ```
 2. Verify no secrets or transient artifacts are staged:
-   - Never commit `.p8`, `.env`, `.local/asc.env`, `GoogleService-Info.plist`, `fastlane/build/`, `fastlane/screenshots-ios/`, `fastlane/screenshots-macos/`, `*.ipa`, `*.pkg`, or `*.dSYM.zip`.
+   - Never commit `.p8`, `.env`, `.local/asc.env`, `GoogleService-Info.plist`, `fastlane/build/`, `fastlane/screenshots-ios/`, `fastlane/screenshots-macos/`, `fastlane/creative-assets/`, `*.ipa`, `*.pkg`, or `*.dSYM.zip`.
 3. Ensure changes are on a feature branch (not `main`), commit with a concise conventional message, and push:
    ```bash
    git -C <submod> push -u origin <branch>

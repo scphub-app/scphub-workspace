@@ -22,7 +22,7 @@ Determine the target endpoint from the request:
 
 ## Release Confirmation Gate
 
-- **Default (semi-automatic)**: Complete implementation, CR, QA/UI tests, GitHub PR sync, and TestFlight upload (`platforms:ios,macos wait:true`), then **STOP** and present a concise release summary (changes, PR links, CI status, test/UI results, version/build, trilingual What's New, screenshot update status). Wait for user confirmation before submitting for review.
+- **Default (semi-automatic)**: Complete implementation, CR, QA/UI tests, GitHub PR sync, and TestFlight upload (`platforms:ios,macos wait:true`), then **STOP** and present a concise release summary (changes, PR links, CI status, test/UI results, version/build, trilingual What's New, screenshot + Product Page Header / Search Results creative asset update status). Wait for user confirmation before submitting for review.
 - **Full-auto override**: Only when the user explicitly authorizes immediate submission (e.g. `"直接提审"` or unambiguous equivalent), proceed directly to `submit_release` with `submit:true` for both iOS and macOS.
 
 ## Pre-Flight Check
@@ -54,7 +54,7 @@ If any worktree is dirty or not on `main`, stop and clarify with the user before
 
 4. **App Store Release (for `testflight` / `appstore` modes)** — follow [scphub-appstore-release](../scphub-appstore-release/SKILL.md).
    - Check Fastlane & `.local/asc.env` prerequisites and confirm `scphub/fastlane/metadata/` baseline exists.
-   - Update localized metadata (`zh-Hans`, `en-US`, `ja`) and conditionally refresh screenshots if visible UI changed or requested.
+   - Update localized metadata (`zh-Hans`, `en-US`, `ja`) and conditionally refresh screenshots and Product Page Header / Search Results creative assets if visible UI, brand visuals, or store messaging changed (or when requested).
    - Upload iOS + macOS builds via `./dev fastlane upload_beta platforms:ios,macos wait:true`.
    - Respect the Release Confirmation Gate above before invoking `submit_release`.
    - If metadata was updated during release, commit and merge those changes via `scphub-git-sync` and re-run `./dev check-clean`.
@@ -70,5 +70,5 @@ Always conclude with a compact summary covering:
 - **CR summary**: independent reviewer findings resolved (Blocker/Major/Minor counts).
 - **QA & UI test results**: iOS/macOS builds, `./dev test`, `./dev ui-test` (+ screenshots inspected).
 - **GitHub PRs & CI**: PR URLs, merge commits, `integration-gate` status, and release tag if created.
-- **App Store Connect**: version & build number, platforms (`iOS + macOS`), metadata/screenshots status, current state (`TestFlight Ready` / `Waiting for Review`).
+- **App Store Connect**: version & build number, platforms (`iOS + macOS`), metadata/screenshots/creative assets (Header & Search Results) status, current state (`TestFlight Ready` / `Waiting for Review`).
 - **Worktree hygiene**: confirmation that `./dev check-clean` exited `0` across all worktrees.
