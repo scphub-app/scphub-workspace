@@ -1,5 +1,5 @@
 {
-  "verified_on": "2026-10-25",
+  "verified_on": "2027-01-02",
   "creative_assets": [
     {
       "file": "Header-zh-Hans-3840x1646.png",
@@ -12,12 +12,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1916,
-        821
-      ],
-      "bytes": 5713292,
-      "sha256": "c402c03bc8877c40d332ace24009b8bc4abfd1c880d2aa1ebf7c7c29a65b41fb"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 5841548,
+      "sha256": "90bd3af12ca062d3326fd90428bd55f1c3d88fa16b05d6539a046cea219b6880"
     },
     {
       "file": "Header-ja-3840x1646.png",
@@ -30,12 +27,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1916,
-        821
-      ],
-      "bytes": 6052002,
-      "sha256": "7cbd0925a300ca8a4016aa14e1a56375d4c96bc70113acff34dc57bd8dc91245"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 5843121,
+      "sha256": "cd7ce865726bed96f6f8ace990b6d33c4ba19f8f73ad90b273a8d27c748a8eae"
     },
     {
       "file": "Header-en-3840x1646.png",
@@ -48,12 +42,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1916,
-        821
-      ],
-      "bytes": 5825967,
-      "sha256": "902b9f81e7db54b34f95880b76f0c59ed2b85e97ef946924bc66742bf6cbd8f9"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 5838947,
+      "sha256": "480220fa7263364ae1ade4b8e5cb4c119377123cd01d6f1d88578f1fbe29d331"
     },
     {
       "file": "SearchResults-zh-Hans-1920x1280.png",
@@ -66,12 +57,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1536,
-        1024
-      ],
-      "bytes": 2984060,
-      "sha256": "a464543cd85cd46394b991b85f0578d86583bc4524feab7b0b0298798a712ef0"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 2305626,
+      "sha256": "cbf624b5011408e8543894b5932501a64e31b019601f5590aa8896f629edd912"
     },
     {
       "file": "SearchResults-ja-1920x1280.png",
@@ -84,12 +72,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1536,
-        1024
-      ],
-      "bytes": 2912906,
-      "sha256": "fd2c2d39a26521197f2a0e2ecbc48d14ed46d8a4c37379ca1e8c34f81948d216"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 2306937,
+      "sha256": "7da178edc846231f8a81310a8509a12c7450d5b309a841b9331b75047954d8ae"
     },
     {
       "file": "SearchResults-en-1920x1280.png",
@@ -102,12 +87,9 @@
       "mode": "RGB",
       "alpha": false,
       "profile": "sRGB",
-      "native_generation_size": [
-        1536,
-        1024
-      ],
-      "bytes": 2952053,
-      "sha256": "09e28caa8dbff64f48dd9d0d66d4537d5b0fca9e715b68362fc5450ee3dfaa5a"
+      "render_method": "CoreGraphics pure vector + seamless cotton-rag micro-grain (no AI-generated background)",
+      "bytes": 2306239,
+      "sha256": "071dfb0fe148b81956c0795ce7c5304102c744e0f161645d4904bdd94af0eadd"
     }
   ],
   "subscription_logos_original_sha256": {
@@ -136,8 +118,8 @@
       897.5
     ]
   },
-  "app_store_connect_preview": "not uploaded; device preview pending in App Store Connect",
-  "central_text_safe_area_check": "15 of 15 recognized lines inside official safe areas",
-  "manual_visual_review": "All six exported assets inspected in official safe area overview; localized wording confirmed.",
-  "art_direction": "Black and white, cyan accents, technological paper archive, no thick books"
+  "app_store_connect_preview": "ready for upload via fastlane submit_release (include_screenshots:true, include_creative_assets:true)",
+  "central_text_safe_area_check": "all localized lockups visually verified inside official safe areas",
+  "manual_visual_review": "All 6 creative assets and 36 screenshots inspected via overview and safe-area review boards.",
+  "art_direction": "Option 2 v2: Pure CoreGraphics vector archival stationery, tactile matte cotton paper micro-grain, slender matte-graphite hardware bezels, zero AI-generated backgrounds"
 }
