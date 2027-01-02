@@ -38,9 +38,9 @@ scphub-workspace/
 本地 data/scpdata-full + tools/ScpData.json
   -> tools/scp.js 更新、清洗、校验、生成 search-index.sqlite
   -> tools/site-pack-builder 生成分站 scppack
-  -> CN 包和 ScpData.json 放入 iOS App Bundle
-  -> 其他 15 个站点发布到 Cloudflare R2
-  -> App 通过内容 API 按需下载
+  -> CN 基线包和 ScpData.json 放入 iOS/macOS App Bundle（保持开箱即读）
+  -> 全部 16 个站点（含 CN 覆盖更新包）发布到 Cloudflare R2
+  -> App 通过内容 API 按需下载 / 更新（CN 使用「内置基线 + 磁盘覆盖」双层仲裁）
 ```
 
 ## 一体化发布工具
@@ -75,7 +75,7 @@ npm run release -- full
 npm run release -- repair --default-version 1 --site zh=2
 ```
 
-该命令生成精确的 15 站生产矩阵：`zh v2`，其他非 CN 站点 `v1`。它会先校验本地
+该命令生成精确的 16 站生产矩阵（含 `cn`）：如 `zh v2`、`cn v4`，其他站点 `v1`。它会先校验本地
 manifest、文件大小、SHA-256 和远端不可变对象，再请求生产确认。
 
 ## 输入与输出位置
@@ -103,7 +103,7 @@ tools/generated-site-packs/site-packs/index.json
 覆盖它并使其只剩该站。因此它只是 staging 构建报告，永远不是生产发布输入。
 
 生产索引由发布工具根据已确认的完整版本矩阵和各站点 manifest 重新生成，并强制恰好包含
-全部 15 个非 CN 站点。
+全部 16 个站点（含 `cn`）。
 
 ## iOS App 资源与运行时目录
 
@@ -118,8 +118,8 @@ tools/generated-site-packs/site-packs/cn/{version}.scppack
 ```
 
 发布工具替换前会显示源/目标版本、大小和 SHA-256，使用同目录临时文件和原子重命名写入，
-随后运行 `ContentPackIntegrationTests`。测试失败会恢复原文件。CN 始终使用 Bundle 包，不在
-远端索引中，也不能在 App 内下载或删除；CN 内容变化必须递增版本并随新版 App 发布。
+随后运行 `ContentPackIntegrationTests`。测试失败会恢复原文件。App Bundle 始终保留 CN 基线包以保证开箱即读；
+当 R2 发布更高版本的 CN 覆盖包时，App 支持应用内独立更新至 `Application Support/site-packs/cn.scppack`，并在覆盖包损坏或内置版本不低于覆盖版本时自动清理并回退至内置基线。
 
 其他站点运行时下载到 Application Support：
 
@@ -172,19 +172,22 @@ npm run deploy:image
 
 ## Firebase Remote Config
 
-App 读取 `main_config` 整个 JSON，而不是单独的 Remote Config 字段。`ai_summary_template`
+App 读取 `main_config` 整个 JSON，而不是单独的 Remote Config 字段。由于中国大陆用户可能无法连接
+Firebase Remote Config，所有字段都必须在 `LocalConfig` / `defaultRemoteConfig` 中提供可用内置默认值，仅将其作为可选覆盖或紧急熔断开关。`ai_summary_template`
 是必填字段；最小有效配置为：
 
 ```json
 {
   "ai_summary_template": "ai-summary-v1",
   "api_base": "https://scphub-api.swiftc.cc",
-  "image_mirror_base": "https://scpimg.swiftc.cc"
+  "image_mirror_base": "https://scpimg.swiftc.cc",
+  "rewarded_pack_fallback_enabled": true
 }
 ```
 
 两个 base 都填写 origin，不带 `/api/v1`，建议不带末尾斜杠。省略 `api_base` 会使用 App
-内置默认值，显式设为空字符串会禁用两类包 API。图片镜像把原 URL 改写为：
+内置默认值，显式设为空字符串会禁用两类包 API。省略 `rewarded_pack_fallback_enabled` 默认为
+`true`（激励广告连续失败/超时且有网时允许免费降级下载扩展包），显式设为 `false` 可远程关闭降级放行。图片镜像把原 URL 改写为：
 
 ```text
 {image_mirror_base}/{original-host}.wdfiles.com/{original-path}
@@ -208,10 +211,10 @@ xcodebuild test \
   -only-testing:scphubTests/ContentPackIntegrationTests
 ```
 
-线上发布完成后，索引必须恰好包含以下 15 个站点且不含 CN：
+线上发布完成后，索引必须恰好包含以下全部 16 个站点（含 `cn`）：
 
 ```text
-cs de en es fr it jp ko pl pt ru th ua vn zh
+cn cs de en es fr it jp ko pl pt ru th ua vn zh
 ```
 
 每个对象都要验证 `Content-Length`、ETag、`Accept-Ranges: bytes`、Range `206` 和完整
