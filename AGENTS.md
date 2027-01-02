@@ -12,6 +12,7 @@ Always open `/Users/swift/Desktop/scphub-workspace.nosync` as the workspace root
 2. **Any App Store / TestFlight release, version bump, or store metadata/screenshot update**:
    - Follow [scphub-ship](.agents/skills/scphub-ship/SKILL.md) (orchestrating all 4 skills including [scphub-appstore-release](.agents/skills/scphub-appstore-release/SKILL.md)).
    - Build and submit **iOS + macOS** simultaneously (`platforms:ios,macos`).
+   - Proactively evaluate and refresh/upload App Store screenshots plus Product Page Header and Search Results creative assets (`include_screenshots:true`, `include_creative_assets:true`) whenever visible UI, brand visuals, store copy, or un-uploaded `AppStoreAssets/CreativeAssets/` assets exist.
    - **Semi-automatic confirmation gate by default**: stop after TestFlight upload and present the release summary; only submit directly without asking when the user explicitly says `"直接提审"`.
 
 3. **Document extension packs (`packs/{packId}`)**:
@@ -19,6 +20,7 @@ Always open `/Users/swift/Desktop/scphub-workspace.nosync` as the workspace root
 
 4. **Core site packs & Cloudflare Workers (`tools/`, `scphub-backend/`)**:
    - Respect the mandatory manual production confirmation gates documented in [README.md](README.md).
+   - Proactively run `npm run deploy:pack` whenever `pack-server` runtime Worker code changes (skip it when only local CLI scripts or tests changed).
 
 ## Repository Hygiene & Safety
 
