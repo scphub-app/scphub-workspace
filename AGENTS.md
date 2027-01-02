@@ -24,3 +24,4 @@ Always open `/Users/swift/Desktop/scphub-workspace.nosync` as the workspace root
 
 - `scphub-workspace` is a **public** repository. Never commit credentials, `.p8` keys, `.local/`, `GoogleService-Info.plist`, or any path rejected by `scripts/check-root-hygiene.sh`.
 - Always leave every local git worktree clean on `main` and synced with `origin/main` (`./dev check-clean`).
+- **Regional Connectivity & Remote Config Defaults**: Users in mainland China (~79% of MAU) may be unable to reach Firebase Remote Config. Every Remote Config key must carry a functional built-in default in `LocalConfig` / `defaultRemoteConfig` and never block core functionality when unreachable (treat Remote Config strictly as optional overrides or emergency kill switches).
